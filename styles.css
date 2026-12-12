@@ -1,0 +1,193 @@
+
+/* Reset default margin, padding, and border */
+body, header, h1, h2, p, section {
+    margin: 0;
+    padding: 0;
+    border: 0;
+}
+
+/* Set background color for the whole page */
+body {
+    background-color: #f5efe5;
+    font-family: Verdana, sans-serif;
+    color: #263746;
+}
+
+/* Style the header */
+header {
+    background-color: #142b3c;
+    color: #ffffff;
+    text-align: left;
+    padding: 35px;
+}
+
+/* Style the section */
+section {
+    max-width: 1000px;
+    margin: 30px auto;
+    padding: 30px;
+    background-color: #ffffff;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+}
+
+/* Style the headings */
+h1, h2 {
+    color: #142b3c;
+}
+
+header h1 {
+    color: #e7c78e;
+    font-size: 42px;
+    margin-bottom: 12px;
+}
+
+h2 {
+    font-size: 26px;
+    margin-top: 25px;
+    margin-bottom: 15px;
+}
+
+/* Style the paragraphs */
+p {
+    font-size: 18px;
+    line-height: 1.8;
+    margin-bottom: 25px;
+}
+
+/* Style the list */
+ul {
+    list-style: square;
+    margin-left: 30px;
+    font-size: 18px;
+    line-height: 1.8;
+}
+
+/* Style the photographs */
+img {
+    display: block;
+    width: 100%;
+    max-width: 600px;
+    max-height: 450px;
+    object-fit: contain;
+    height: auto;
+    margin: 20px auto;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+/* Display photographs side by side */
+.gallery {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+}
+
+.gallery figure {
+    flex: 1 1 300px;
+    margin: 0;
+}
+
+.gallery img {
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+}
+
+/* Style the photograph citations */
+figcaption {
+    font-size: 12px;
+    color: #465564;
+    text-align: center;
+    line-height: 1.6;
+    margin-bottom: 25px;
+    overflow-wrap: anywhere;
+}
+
+/* Style the horizontal line */
+hr {
+    border: 0;
+    height: 3px;
+    background-color: #c9a66b;
+    margin: 30px;
+}
+
+/* Style the portrait coffee photograph */
+img[src="images/arabic-coffee.jpg"] {
+    width: auto;
+    max-width: 100%;
+    max-height: 450px;
+    height: auto;
+    object-fit: contain;
+}
+
+
+/* Style the references section */
+.references p {
+    font-size: 14px;
+    line-height: 1.8;
+    padding-left: 30px;
+    text-indent: -30px;
+    overflow-wrap: anywhere;
+}
+
+/* Style hyperlinks */
+a {
+    color: #326780;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* Style the footer */
+footer {
+    background-color: #142b3c;
+    color: #e7c78e;
+    text-align: center;
+    padding: 25px;
+}
+
+footer p {
+    font-size: 14px;
+    margin: 0;
+}
+
+/* Responsive design for mobile devices */
+@media screen and (max-width: 768px) {
+    header {
+        padding: 25px;
+    }
+
+    header h1 {
+        font-size: 32px;
+    }
+
+    section {
+        margin: 15px;
+        padding: 20px;
+    }
+
+    h2 {
+        font-size: 22px;
+    }
+
+    p {
+        font-size: 16px;
+    }
+
+    .gallery {
+        flex-direction: column;
+    }
+
+    .gallery figure {
+        flex: auto;
+        min-width: 0;
+    }
+
+    .gallery img {
+        height: auto;
+    }
+}
